@@ -1,0 +1,6 @@
+{
+  "name": "Qarabağ & Xəzər: Azərbaycan 4x4",
+  "description": "Azərbaycanın bütün bölgələrini əhatə edən açıq dünya avtomobil simulyatoru və taktiki aksion oyunu. 22 avtomobil, TPS/FPS kokpit, dinamik hava, UAV dron və missiyalar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
